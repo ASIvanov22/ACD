@@ -1,0 +1,17 @@
+# Python и Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Временни файлове, създавани при повторно изпълнение на notebook-а
+bank_crm_profession/
+saved_model/
+
+# Node.js (проверката на уеб приложението)
+node_modules/
+package-lock.json
+
+# Системни
+.DS_Store
+Thumbs.db

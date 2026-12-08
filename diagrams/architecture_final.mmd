@@ -1,0 +1,18 @@
+---
+title: "Финален модел: D: wide & deep (Concatenate)"
+---
+flowchart TD
+  client_features(["Вход: client_features<br/>20"])
+  deep1["deep1<br/>Dense<br/>units: 64<br/>activation: relu<br/>изход: 64<br/>параметри: 1,344"]
+  client_features --> deep1
+  deep_drop["deep_drop<br/>Dropout<br/>rate: 0.2<br/>изход: 64"]
+  deep1 --> deep_drop
+  deep2["deep2<br/>Dense<br/>units: 32<br/>activation: relu<br/>изход: 32<br/>параметри: 2,080"]
+  deep_drop --> deep2
+  wide_plus_deep["wide_plus_deep<br/>Concatenate<br/>изход: 52"]
+  client_features --> wide_plus_deep
+  deep2 --> wide_plus_deep
+  job_probs["job_probs<br/>Dense<br/>units: 11<br/>activation: softmax<br/>изход: 11<br/>параметри: 583"]
+  wide_plus_deep --> job_probs
+  total[/"Общо параметри: 4,007"/]
+  style total fill:#f5f5f5,stroke:#999

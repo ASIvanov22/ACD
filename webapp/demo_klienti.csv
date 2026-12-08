@@ -1,0 +1,13 @@
+client_id;age;marital;education;default;housing;loan;y
+K01;19;single;high.school;no;no;no;no
+K02;72;divorced;high.school;no;yes;no;yes
+K03;29;single;professional.course;no;yes;no;no
+K04;47;married;unknown;unknown;no;no;no
+K05;35;married;university.degree;no;yes;no;no
+K06;52;married;basic.9y;unknown;yes;no;no
+K07;24;single;university.degree;no;no;no;yes
+K08;66;married;basic.4y;no;no;no;no
+K09;41;divorced;high.school;no;yes;yes;no
+K10;150;single;high.school;no;no;no;no
+K11;38;married;doctorate;no;yes;no;no
+K12;30;;high.school;no;no;no;no

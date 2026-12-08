@@ -1,0 +1,7 @@
+{
+  "name": "crm-assistant-tests",
+  "private": true,
+  "description": "Проверка, че логиката на уеб приложението (logic.js + TF.js) дава същото като notebook-а",
+  "scripts": { "test": "node test_logic.js .. cases.json" },
+  "dependencies": { "@tensorflow/tfjs": "4.22.0" }
+}

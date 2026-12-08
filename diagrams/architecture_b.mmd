@@ -1,0 +1,33 @@
+---
+title: "B: дълбока и тясна, BN+Dropout (3×64)"
+---
+flowchart TD
+  input(["Вход<br/>20"])
+  dense_101["dense_101<br/>Dense<br/>units: 64<br/>изход: 64<br/>параметри: 1,280"]
+  input --> dense_101
+  batch_normalization["batch_normalization<br/>BatchNormalization<br/>изход: 64<br/>параметри: 256"]
+  dense_101 --> batch_normalization
+  activation["activation<br/>Activation<br/>activation: relu<br/>изход: 64"]
+  batch_normalization --> activation
+  dropout_34["dropout_34<br/>Dropout<br/>rate: 0.2<br/>изход: 64"]
+  activation --> dropout_34
+  dense_102["dense_102<br/>Dense<br/>units: 64<br/>изход: 64<br/>параметри: 4,096"]
+  dropout_34 --> dense_102
+  batch_normalization_1["batch_normalization_1<br/>BatchNormalization<br/>изход: 64<br/>параметри: 256"]
+  dense_102 --> batch_normalization_1
+  activation_1["activation_1<br/>Activation<br/>activation: relu<br/>изход: 64"]
+  batch_normalization_1 --> activation_1
+  dropout_35["dropout_35<br/>Dropout<br/>rate: 0.2<br/>изход: 64"]
+  activation_1 --> dropout_35
+  dense_103["dense_103<br/>Dense<br/>units: 64<br/>изход: 64<br/>параметри: 4,096"]
+  dropout_35 --> dense_103
+  batch_normalization_2["batch_normalization_2<br/>BatchNormalization<br/>изход: 64<br/>параметри: 256"]
+  dense_103 --> batch_normalization_2
+  activation_2["activation_2<br/>Activation<br/>activation: relu<br/>изход: 64"]
+  batch_normalization_2 --> activation_2
+  dropout_36["dropout_36<br/>Dropout<br/>rate: 0.2<br/>изход: 64"]
+  activation_2 --> dropout_36
+  dense_104["dense_104<br/>Dense<br/>units: 11<br/>activation: softmax<br/>изход: 11<br/>параметри: 715"]
+  dropout_36 --> dense_104
+  total[/"Общо параметри: 10,955"/]
+  style total fill:#f5f5f5,stroke:#999

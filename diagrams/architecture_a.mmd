@@ -1,0 +1,13 @@
+---
+title: "A: плитка и широка (1×256)"
+---
+flowchart TD
+  input(["Вход<br/>20"])
+  dense_99["dense_99<br/>Dense<br/>units: 256<br/>activation: relu<br/>изход: 256<br/>параметри: 5,376"]
+  input --> dense_99
+  dropout_33["dropout_33<br/>Dropout<br/>rate: 0.3<br/>изход: 256"]
+  dense_99 --> dropout_33
+  dense_100["dense_100<br/>Dense<br/>units: 11<br/>activation: softmax<br/>изход: 11<br/>параметри: 2,827"]
+  dropout_33 --> dense_100
+  total[/"Общо параметри: 8,203"/]
+  style total fill:#f5f5f5,stroke:#999
